@@ -1,0 +1,51 @@
+/* servies section */
+
+
+#services 
+{
+    padding: 80px 0;
+}
+
+.service-img 
+{
+    width: 100px;
+    margin-top: 20px;
+}
+.services
+{
+    /* padding: 20px ; */
+    /* background-color: blueviolet; */
+}
+
+.services p {
+    text-align: justify;
+    padding: 10px !important;
+}
+
+/* .services h4 
+{
+    padding: 5px;
+    margin-top: 20px;
+} */
+
+hr
+{
+    width: 200px;
+    margin: 50px auto;
+    border: 2px solid rgb(0, 0, 0);
+    height: 100px;
+    color: black;
+    display: block;
+    
+}
+
+ .btn-primary 
+{
+    box-sizing: none;
+    padding: 8px 25px;
+    border: none;
+    border-radius: 20px;
+    background: linear-gradient(90deg, hsla(205, 46%, 30%, 1) 0%, hsla(260, 29%, 36%, 1) 100%);
+
+    
+}
